@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jupyter-mcp": {
+      "command": "pixi",
+      "args": ["run", "-e", "lab", "jupyter-server-mcp-proxy"]
+    }
+  }
+}

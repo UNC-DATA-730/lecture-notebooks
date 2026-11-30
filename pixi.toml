@@ -7,7 +7,7 @@ platforms = ["osx-64", "osx-arm64", "linux-64"]
 version = "0.1.0"
 
 [tasks]
-run-lab = { cmd = "jupyter lab --ip='*' --no-browser", default-environment = "lab" }
+run-lab = { cmd = "jupyter lab --ip='*' --no-browser --config=jupyter_config.py", default-environment = "lab" }
 
 [dependencies]
 python = "3.13.*"
@@ -29,6 +29,12 @@ altair = "*"
 ipykernel = "*"
 drawdata = ">=0.5.2,<0.6"
 jupyterlab = ">=4.6.2,<5"
+jupyter-server-mcp = ">=0.4.1,<0.5"
+jupyter-ai-tools = ">=0.8.0,<0.9"
+jupyter-ai-acp-client = ">=0.3.4,<0.4"
+jupyter-collaboration = ">=5.0.4,<6"
+r-leaflet = ">=2.2.3,<3"
+r-probably = ">=1.2.0,<2"
 
 [pypi-dependencies]
 palmerpenguins = "*"
